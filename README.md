@@ -1,4 +1,4 @@
-# Induction Motor Vibration Research Data
+# Cross Dataset Evaluation of Induction Motor Vibration Fault Classifiers Across Operating Conditions and Test Rigs
 
 This repository contains analysis code, derived feature tables, saved results, and the Figures 1–11 exports for a study of induction-motor vibration fault classification across the University of Ottawa and MCC5-THU datasets.
 
