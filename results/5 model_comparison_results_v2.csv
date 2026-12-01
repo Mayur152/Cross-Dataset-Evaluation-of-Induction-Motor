@@ -1,0 +1,13 @@
+experiment,model,train_recordings,test_recordings,accuracy,macro_precision,macro_recall,macro_f1
+"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,48,16,0.625,0.58125,0.625,0.5714285714285714
+"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,48,16,0.6875,0.6125,0.6875,0.6339285714285714
+"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,48,16,0.75,0.7291666666666666,0.75,0.7166666666666666
+"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,48,16,0.5,0.4375,0.5,0.4625
+"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,48,16,0.8125,0.7708333333333333,0.8125,0.7666666666666666
+"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,48,16,0.5,0.6145833333333333,0.5,0.5166666666666666
+cross-load unloaded to loaded,SVM_RBF,64,64,0.34375,0.34203296703296704,0.34375,0.333982683982684
+cross-load unloaded to loaded,Random_Forest,64,64,0.328125,0.31865079365079363,0.328125,0.30106005106005107
+cross-load unloaded to loaded,XGBoost,64,64,0.34375,0.307141323588692,0.34375,0.3107699805068226
+cross-load loaded to unloaded,SVM_RBF,64,64,0.34375,0.3269320956820957,0.34375,0.32520207475702834
+cross-load loaded to unloaded,Random_Forest,64,64,0.375,0.33974358974358976,0.375,0.3476190476190476
+cross-load loaded to unloaded,XGBoost,64,64,0.4375,0.42124368686868685,0.4375,0.42047301576132845

@@ -1,0 +1,5 @@
+experiment,train_recordings,test_recordings,accuracy,macro_f1
+same-load unloaded: profiles 1-6 to 7-8,48,16,0.5625,0.4839285714285715
+same-load loaded: profiles 1-6 to 7-8,48,16,0.5,0.46726190476190477
+cross-load unloaded to loaded,64,64,0.21875,0.21551816239316238
+cross-load loaded to unloaded,64,64,0.328125,0.2998215374666613

@@ -1,0 +1,2 @@
+Ottawa_recordings,MCC5_recordings,classes,Ottawa_unique_recordings,MCC5_unique_recordings,Ottawa_all_source_files_exist,MCC5_all_source_files_exist,Ottawa_splits,MCC5_splits,experimental_unit,CORAL
+64,48,H-H;K-A;S-W;V-U,64,48,True,True,leave one complete profile out,Original: hold one speed/torque setting within each acquisition mode; stricter sensitivity: hold one paired rpm/Nm setting across both modes (6 folds),original recording; features aggregated across windows before split,unlabeled target-batch transductive; target labels are used only for scoring

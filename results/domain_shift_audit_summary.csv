@@ -1,0 +1,2 @@
+n_ottawa_recordings,n_mcc5_recordings,pca_pc1_explained_variance,pca_pc2_explained_variance,domain_classifier_mean_balanced_accuracy,domain_classifier_sd_balanced_accuracy,cv,interpretation
+64,48,0.6068887266009992,0.15876250975123052,1.0,0.0,"5-fold stratified, 20 repeats; labels are dataset identity only",Descriptive evidence of feature-distribution shift; not a fault-classification score

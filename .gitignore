@@ -1,0 +1,15 @@
+# Ignore machine-specific and temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+# Do not commit raw dataset archives or unreviewed manuscripts
+*.zip
+*.7z
+*.mat
+*.docx

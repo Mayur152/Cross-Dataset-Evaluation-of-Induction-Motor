@@ -1,0 +1,17 @@
+dataset,aggregation,feature_variant,model,pooled_macro_f1,pooled_accuracy,folds
+MCC5,mean,amplitude_normalized,Random_Forest,0.5278352887048539,0.5208333333333334,5
+MCC5,mean,amplitude_normalized,SVM_RBF,0.4891414141414141,0.5,5
+MCC5,mean,raw,Random_Forest,0.6192783094098884,0.625,5
+MCC5,mean,raw,SVM_RBF,0.5073940302575984,0.5208333333333334,5
+MCC5,median,amplitude_normalized,Random_Forest,0.5301612903225806,0.5416666666666666,5
+MCC5,median,amplitude_normalized,SVM_RBF,0.47690235690235694,0.4791666666666667,5
+MCC5,median,raw,Random_Forest,0.5969098883572568,0.6041666666666666,5
+MCC5,median,raw,SVM_RBF,0.5262820512820513,0.5208333333333334,5
+Ottawa,mean,amplitude_normalized,Random_Forest,0.548859311898105,0.5625,8
+Ottawa,mean,amplitude_normalized,SVM_RBF,0.5042290706605222,0.5,8
+Ottawa,mean,raw,Random_Forest,0.5001822738664844,0.546875,8
+Ottawa,mean,raw,SVM_RBF,0.5587606837606838,0.578125,8
+Ottawa,median,amplitude_normalized,Random_Forest,0.551420946112965,0.5625,8
+Ottawa,median,amplitude_normalized,SVM_RBF,0.5082661290322581,0.515625,8
+Ottawa,median,raw,Random_Forest,0.5956318501681405,0.609375,8
+Ottawa,median,raw,SVM_RBF,0.5260776986651854,0.546875,8

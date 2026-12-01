@@ -1,0 +1,7 @@
+direction,method,model,n_train_recordings,n_test_recordings,accuracy,macro_precision,macro_recall,macro_f1,target_labels_used_for_fit,uses_unlabeled_target_feature_distribution
+Ottawa_to_MCC5,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",SVM_RBF,64,48,0.3125,0.28125,0.3125,0.29464285714285715,False,True
+Ottawa_to_MCC5,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",Random_Forest,64,48,0.20833333333333334,0.20018796992481203,0.20833333333333331,0.20048499887209564,False,True
+Ottawa_to_MCC5,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",XGBoost,64,48,0.2916666666666667,0.33536967418546365,0.2916666666666667,0.2953014256070283,False,True
+MCC5_to_Ottawa,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",SVM_RBF,48,64,0.1875,0.243099006256901,0.1875,0.20992519613209268,False,True
+MCC5_to_Ottawa,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",Random_Forest,48,64,0.21875,0.2048611111111111,0.21875,0.2113970588235294,False,True
+MCC5_to_Ottawa,"CORAL; source and unlabeled target domainwise z-score, then source covariance alignment",XGBoost,48,64,0.234375,0.19490740740740742,0.234375,0.20765459221948343,False,True

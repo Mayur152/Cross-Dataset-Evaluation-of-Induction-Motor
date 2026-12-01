@@ -1,0 +1,145 @@
+evaluation_file,experiment,model,class,support,precision,recall,f1,load
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,H-H,8,0.6666666666666666,1.0,0.8,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,R-U,8,0.07692307692307693,0.125,0.09523809523809525,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,R-M,8,0.6666666666666666,0.5,0.5714285714285715,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,S-W,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,B-R,8,0.3076923076923077,0.5,0.380952380952381,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,K-A,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,Random_Forest,F-B,8,1.0,0.875,0.9333333333333333,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,H-H,8,0.6153846153846154,1.0,0.761904761904762,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,R-U,8,0.18181818181818182,0.25,0.2105263157894737,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,R-M,8,0.6,0.375,0.4615384615384615,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,S-W,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,B-R,8,0.25,0.25,0.25,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,K-A,8,0.1111111111111111,0.125,0.11764705882352941,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,SVM_RBF,F-B,8,0.8571428571428571,0.75,0.7999999999999999,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,H-H,8,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,R-U,8,0.2727272727272727,0.375,0.3157894736842105,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,R-M,8,0.625,0.625,0.625,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,S-W,8,0.3333333333333333,0.125,0.18181818181818182,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,B-R,8,0.25,0.375,0.3,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,K-A,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load loaded to unloaded,XGBoost,F-B,8,0.8888888888888888,1.0,0.9411764705882353,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,H-H,8,0.8,0.5,0.6153846153846154,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,R-U,8,0.1111111111111111,0.25,0.15384615384615383,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,R-M,8,0.4,0.5,0.4444444444444445,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,S-W,8,0.3333333333333333,0.125,0.18181818181818182,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,B-R,8,0.3333333333333333,0.25,0.28571428571428575,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,K-A,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,Random_Forest,F-B,8,0.5714285714285714,1.0,0.7272727272727273,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,H-H,8,1.0,0.75,0.8571428571428571,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,R-U,8,0.07142857142857142,0.125,0.09090909090909091,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,R-M,8,0.3076923076923077,0.5,0.380952380952381,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,S-W,8,0.16666666666666666,0.125,0.14285714285714288,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,B-R,8,0.3333333333333333,0.5,0.4,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,K-A,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,SVM_RBF,F-B,8,0.8571428571428571,0.75,0.7999999999999999,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,H-H,8,0.8571428571428571,0.75,0.7999999999999999,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,R-U,8,0.2631578947368421,0.625,0.37037037037037035,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,R-M,8,0.23076923076923078,0.375,0.2857142857142857,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,S-W,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,V-U,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,B-R,8,0.2727272727272727,0.375,0.3157894736842105,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,K-A,8,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,cross-load unloaded to loaded,XGBoost,F-B,8,0.8333333333333334,0.625,0.7142857142857143,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,R-U,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,R-M,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,S-W,2,0.5,1.0,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,V-U,2,0.6666666666666666,1.0,0.8,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,B-R,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,K-A,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",Random_Forest,F-B,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,R-U,2,0.3333333333333333,0.5,0.4,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,R-M,2,0.6666666666666666,1.0,0.8,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,S-W,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,V-U,2,0.5,0.5,0.5,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,B-R,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,K-A,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",SVM_RBF,F-B,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,R-U,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,R-M,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,S-W,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,V-U,2,0.6666666666666666,1.0,0.8,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,B-R,2,0.25,0.5,0.3333333333333333,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,K-A,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load loaded: profiles 1-6 train, 7-8 test",XGBoost,F-B,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,R-U,2,0.5,0.5,0.5,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,R-M,2,0.4,1.0,0.5714285714285715,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,S-W,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,V-U,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,B-R,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,K-A,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",Random_Forest,F-B,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,R-U,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,R-M,2,0.25,0.5,0.3333333333333333,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,S-W,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,V-U,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,B-R,2,0.4,1.0,0.5714285714285715,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,K-A,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",SVM_RBF,F-B,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,H-H,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,R-U,2,1.0,0.5,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,R-M,2,0.5,1.0,0.6666666666666666,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,S-W,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,V-U,2,0.0,0.0,0.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,B-R,2,1.0,1.0,1.0,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,K-A,2,0.3333333333333333,0.5,0.4,
+model_comparison_confusion_matrices_v2.csv,"same-load unloaded: profiles 1-6 train, 7-8 test",XGBoost,F-B,2,1.0,1.0,1.0,
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,H-H,8,0.4666666666666667,0.875,0.608695652173913,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,R-U,8,0.625,0.625,0.625,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,R-M,8,0.7142857142857143,0.625,0.6666666666666666,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,S-W,8,0.36363636363636365,0.5,0.4210526315789474,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,V-U,8,0.5555555555555556,0.625,0.5882352941176471,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,B-R,8,1.0,0.375,0.5454545454545454,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,K-A,8,0.25,0.125,0.16666666666666666,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,F-B,8,1.0,0.875,0.9333333333333333,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,H-H,8,0.5,1.0,0.6666666666666666,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,R-U,8,0.2857142857142857,0.25,0.26666666666666666,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,R-M,8,0.4444444444444444,0.5,0.47058823529411764,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,S-W,8,0.23076923076923078,0.375,0.2857142857142857,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,V-U,8,0.6666666666666666,0.25,0.36363636363636365,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,B-R,8,0.4444444444444444,0.5,0.47058823529411764,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,K-A,8,0.0,0.0,0.0,loaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,F-B,8,1.0,0.75,0.8571428571428571,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,H-H,8,0.46153846153846156,0.75,0.5714285714285714,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,R-U,8,0.75,0.375,0.5,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,R-M,8,0.5714285714285714,0.5,0.5333333333333333,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,S-W,8,0.3333333333333333,0.375,0.35294117647058826,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,V-U,8,0.5555555555555556,0.625,0.5882352941176471,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,B-R,8,0.42857142857142855,0.375,0.39999999999999997,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,K-A,8,0.2222222222222222,0.25,0.23529411764705882,loaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,F-B,8,1.0,0.75,0.8571428571428571,loaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,H-H,8,0.5,0.875,0.6363636363636364,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,R-U,8,0.5,0.5,0.5,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,R-M,8,0.4166666666666667,0.625,0.5,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,S-W,8,0.875,0.875,0.875,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,V-U,8,0.0,0.0,0.0,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,B-R,8,0.5555555555555556,0.625,0.5882352941176471,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,K-A,8,0.6666666666666666,0.25,0.36363636363636365,unloaded
+grouped_profile_cv_confusion_matrices.csv,,Random_Forest,F-B,8,0.875,0.875,0.875,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,H-H,8,0.7777777777777778,0.875,0.823529411764706,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,R-U,8,0.5,0.5,0.5,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,R-M,8,0.5,0.5,0.5,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,S-W,8,0.7,0.875,0.7777777777777777,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,V-U,8,0.25,0.125,0.16666666666666666,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,B-R,8,0.375,0.75,0.5,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,K-A,8,0.0,0.0,0.0,unloaded
+grouped_profile_cv_confusion_matrices.csv,,SVM_RBF,F-B,8,0.875,0.875,0.875,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,H-H,8,0.5,1.0,0.6666666666666666,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,R-U,8,0.42857142857142855,0.375,0.39999999999999997,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,R-M,8,0.5,0.625,0.5555555555555556,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,S-W,8,0.8333333333333334,0.625,0.7142857142857143,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,V-U,8,0.16666666666666666,0.125,0.14285714285714288,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,B-R,8,0.8333333333333334,0.625,0.7142857142857143,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,K-A,8,0.3333333333333333,0.25,0.28571428571428575,unloaded
+grouped_profile_cv_confusion_matrices.csv,,XGBoost,F-B,8,1.0,0.875,0.9333333333333333,unloaded
